@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرسه هوشمند دخترانه</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- افکت پس‌زمینه -->
+<div class="background-circle one"></div>
+<div class="background-circle two"></div>
+
+<div class="container">
+
+    <!-- بخش تصویر -->
+    <div class="left-side">
+        <img src="images/hero.png" alt="مدرسه">
+    </div>
+
+    <!-- بخش معرفی -->
+    <div class="right-side">
+
+        <div class="login-card">
+
+            <h1>
+                <i class="fa-solid fa-school"></i>
+                مدرسه هوشمند دخترانه
+            </h1>
+
+            <p>
+                به سامانه آموزشی مدرن و زیبا خوش آمدید 🌸
+            </p>
+
+            <div style="margin:20px 0; color:#666; line-height:1.8;">
+                <p>📚 مدیریت تکالیف و آموزش آنلاین</p>
+                <p>👩‍🏫 ارتباط آسان معلم و دانش‌آموز</p>
+                <p>👨‍👩‍👧 دسترسی اولیا به وضعیت تحصیلی</p>
+            </div>
+
+            <button onclick="goLogin()">
+                ورود به سامانه
+            </button>
+
+            <div class="back-home">
+                <a href="login.html">
+                    <i class="fa fa-sign-in-alt"></i>
+                    رفتن به صفحه ورود
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function goLogin(){
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود به سامانه مدرسه</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <!-- فونت -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- آیکون -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- دایره های پس زمینه -->
+    <div class="background-circle one"></div>
+    <div class="background-circle two"></div>
+
+    <div class="container">
+
+        <!-- تصویر -->
+        <div class="left-side">
+
+            <img src="images/hero.png" alt="دانش آموز">
+
+        </div>
+
+        <!-- فرم ورود -->
+        <div class="right-side">
+
+            <div class="login-card">
+
+                <h1>
+                    <i class="fa-solid fa-school"></i>
+                    سامانه مدرسه هوشمند
+                </h1>
+
+                <p>
+                    به سامانه آموزشی خوش آمدید 🌸
+                </p>
+
+                <!-- انتخاب نقش -->
+
+                <div class="role-box">
+
+                    <label>
+                        <input type="radio" name="role" checked>
+                        <span>👧 دانش آموز</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="role">
+                        <span>👩‍🏫 معلم</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="role">
+                        <span>👨‍👩‍👧 ولی</span>
+                    </label>
+
+                </div>
+
+                <!-- نام کاربری -->
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input
+                        type="text"
+                          id="username"
+                        placeholder="نام کاربری">
+
+                </div>
+
+                <!-- رمز عبور -->
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        placeholder="رمز عبور"
+                        id="password">
+
+                    <i
+                        class="fa-solid fa-eye toggle-password"
+                        id="togglePassword"></i>
+
+                </div>
+
+                <!-- مرا به خاطر بسپار -->
+
+                <div class="remember">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        مرا به خاطر بسپار
+
+                    </label>
+
+                    <a href="#">
+
+                        رمز عبور را فراموش کرده ام
+
+                    </a>
+
+                </div>
+
+                <!-- دکمه ورود -->
+
+                <button id="loginBtn">
+
+                    ورود به سامانه
+
+                </button>
+
+                <!-- بازگشت -->
+
+                <div class="back-home">
+
+                    <a href="index.html">
+
+                        <i class="fa-solid fa-house"></i>
+
+                        بازگشت به صفحه اصلی
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

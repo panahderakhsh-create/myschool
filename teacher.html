@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل معلم</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- نوار بالا -->
+<header class="topbar">
+
+    <div class="logo">
+        👩‍🏫 پنل معلم - مدرسه هوشمند
+    </div>
+
+    <div class="user-info">
+
+        <span id="teacherName">معلم</span>
+
+        <button onclick="logout()">
+            خروج
+        </button>
+
+    </div>
+
+</header>
+
+<!-- بدنه -->
+<div class="container">
+
+    <!-- منو -->
+    <aside class="sidebar">
+
+        <ul>
+            <li class="active"><i class="fa fa-home"></i> داشبورد</li>
+            <li><i class="fa fa-users"></i> دانش‌آموزان</li>
+            <li><i class="fa fa-book"></i> تکالیف</li>
+            <li><i class="fa fa-bell"></i> اطلاعیه‌ها</li>
+            <li><i class="fa fa-upload"></i> آپلود فایل</li>
+        </ul>
+
+    </aside>
+
+    <!-- محتوا -->
+    <main class="content">
+
+        <h2>👩‍🏫 خوش آمدید به پنل معلم</h2>
+
+        <p id="welcomeText"></p>
+
+        <!-- کارت‌ها -->
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa fa-users"></i>
+                <h3>دانش‌آموزان</h3>
+                <p>مشاهده لیست کلاس</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-book"></i>
+                <h3>ثبت تکلیف</h3>
+                <p>ارسال تکلیف جدید</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-bell"></i>
+                <h3>اطلاعیه‌ها</h3>
+                <p>ارسال اطلاعیه برای دانش‌آموزان</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-upload"></i>
+                <h3>فایل‌ها</h3>
+                <p>آپلود فایل آموزشی</p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script>
+    // گرفتن اطلاعات کاربر
+    const user = JSON.parse(localStorage.getItem("currentUser"));
+
+    if (!user || user.role !== "teacher") {
+        window.location.href = "login.html";
+    }
+
+    document.getElementById("teacherName").innerText = user.name;
+    document.getElementById("welcomeText").innerText =
+        `خوش آمدید ${user.name} 🌸`;
+
+    function logout() {
+        localStorage.removeItem("currentUser");
+        window.location.href = "login.html";
+    }
+</script>
+
+</body>
+
+</html>

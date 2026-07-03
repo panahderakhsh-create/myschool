@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "role": "teacher",
+        "username": "teacher",
+        "password": "1234",
+        "name": "خانم زبیده درخش"
+    },
+
+    {
+        "id": 2,
+        "role": "student",
+        "username": "st1001",
+        "password": "1111",
+        "name": "فاطمه محمدی",
+        "class": "چهارم الف"
+    },
+
+    {
+        "id": 3,
+        "role": "student",
+        "username": "st1002",
+        "password": "2222",
+        "name": "زهرا احمدی",
+        "class": "چهارم الف"
+    },
+
+    {
+        "id": 4,
+        "role": "parent",
+        "username": "parent1",
+        "password": "3333",
+        "name": "ولی فاطمه محمدی"
+    }
+]

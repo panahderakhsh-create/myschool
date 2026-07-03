@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل اولیا</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- نوار بالا -->
+<header class="topbar">
+
+    <div class="logo">
+        👨‍👩‍👧 پنل اولیا - مدرسه هوشمند
+    </div>
+
+    <div class="user-info">
+
+        <span id="parentName">ولی</span>
+
+        <button onclick="logout()">
+            خروج
+        </button>
+
+    </div>
+
+</header>
+
+<!-- بدنه -->
+<div class="container">
+
+    <!-- منو -->
+    <aside class="sidebar">
+
+        <ul>
+            <li class="active"><i class="fa fa-home"></i> داشبورد</li>
+            <li><i class="fa fa-chart-line"></i> وضعیت تحصیلی</li>
+            <li><i class="fa fa-book"></i> تکالیف</li>
+            <li><i class="fa fa-bell"></i> اطلاعیه‌ها</li>
+            <li><i class="fa fa-star"></i> امتیازها</li>
+        </ul>
+
+    </aside>
+
+    <!-- محتوا -->
+    <main class="content">
+
+        <h2>👨‍👩‍👧 خوش آمدید به پنل اولیا</h2>
+
+        <p id="welcomeText"></p>
+
+        <!-- کارت‌ها -->
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa fa-chart-line"></i>
+                <h3>وضعیت تحصیلی</h3>
+                <p>مشاهده عملکرد دانش‌آموز</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-book"></i>
+                <h3>تکالیف</h3>
+                <p>بررسی تکالیف انجام شده</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-bell"></i>
+                <h3>اطلاعیه‌ها</h3>
+                <p>آخرین اخبار مدرسه</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-star"></i>
+                <h3>امتیازها</h3>
+                <p>امتیاز و تشویق‌ها</p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script>
+    const user = JSON.parse(localStorage.getItem("currentUser"));
+
+    if (!user || user.role !== "parent") {
+        window.location.href = "login.html";
+    }
+
+    document.getElementById("parentName").innerText = user.name;
+    document.getElementById("welcomeText").innerText =
+        `خوش آمدید ${user.name} 🌸`;
+
+    function logout() {
+        localStorage.removeItem("currentUser");
+        window.location.href = "login.html";
+    }
+</script>
+
+</body>
+
+</html>

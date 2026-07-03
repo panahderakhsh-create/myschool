@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل دانش‌آموز</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- نوار بالا -->
+<header class="topbar">
+
+    <div class="logo">
+        🌸 مدرسه هوشمند
+    </div>
+
+    <div class="user-info">
+
+        <span id="studentName">دانش‌آموز</span>
+
+        <button onclick="logout()">
+            خروج
+        </button>
+
+    </div>
+
+</header>
+
+<!-- محتوای اصلی -->
+<div class="container">
+
+    <!-- منو -->
+    <aside class="sidebar">
+
+        <ul>
+            <li class="active"><i class="fa fa-home"></i> داشبورد</li>
+            <li><i class="fa fa-book"></i> تکالیف</li>
+            <li><i class="fa fa-bell"></i> اطلاعیه‌ها</li>
+            <li><i class="fa fa-file"></i> فایل‌ها</li>
+        </ul>
+
+    </aside>
+
+    <!-- محتوا -->
+    <main class="content">
+
+        <h2>🌸 خوش آمدی به پنل دانش‌آموز</h2>
+
+        <p id="welcomeText"></p>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fa fa-book"></i>
+                <h3>تکالیف امروز</h3>
+                <p>مشاهده و انجام تکالیف</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-bell"></i>
+                <h3>اطلاعیه‌ها</h3>
+                <p>آخرین اخبار مدرسه</p>
+            </div>
+
+            <div class="card">
+                <i class="fa fa-star"></i>
+                <h3>امتیازها</h3>
+                <p>مشاهده امتیازهای شما</p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script>
+    // گرفتن اطلاعات کاربر از localStorage
+    const user = JSON.parse(localStorage.getItem("currentUser"));
+
+    if (!user) {
+        window.location.href = "login.html";
+    }
+
+    document.getElementById("studentName").innerText = user.name;
+    document.getElementById("welcomeText").innerText =
+        `خوش آمدی ${user.name} 🌸`;
+
+    function logout() {
+        localStorage.removeItem("currentUser");
+        window.location.href = "login.html";
+    }
+</script>
+
+</body>
+
+</html>
